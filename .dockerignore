@@ -1,0 +1,9 @@
+.git
+.gitignore
+logmind.db
+Doc/
+tests/
+agent.md
+docker-compose*.yml
+LICENSE
+README.md

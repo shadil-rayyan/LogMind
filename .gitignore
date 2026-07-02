@@ -1,0 +1,23 @@
+# Binaries
+logmind
+*.exe
+*.test
+*.out
+
+# Database
+logmind.db
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/

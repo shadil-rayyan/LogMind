@@ -6,7 +6,9 @@ theme:
 nav:
   - Home: index.md
   - Getting Started: usage.md
-  - Examples: examples.md
+  - Examples:
+      - Overview: examples.md
+      - Distributed Order System: examples/distributed-order-system.md
   - Contributing: contributing.md
   - Decision Log:
       - Overview: decisions/index.md
