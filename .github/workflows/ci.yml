@@ -10,7 +10,7 @@ jobs:
   static-security:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Go
       uses: actions/setup-go@v4
       with:
@@ -27,7 +27,7 @@ jobs:
   semgrep:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Run Semgrep SAST
       run: |
         docker run --rm -v "${{ github.workspace }}:/src" returntocorp/semgrep semgrep scan --config auto --fail-on-error
@@ -35,7 +35,7 @@ jobs:
   trivy:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Run Trivy Vulnerability Scanner
       uses: aquasecurity/trivy-action@master
       with:
@@ -49,7 +49,7 @@ jobs:
   checkov:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Run Checkov IaC Scanner
       uses: bridgecrewio/checkov-action@master
       with:
@@ -61,7 +61,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Go
       uses: actions/setup-go@v4
       with:
@@ -76,7 +76,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Go
       uses: actions/setup-go@v5
       with:
@@ -89,7 +89,7 @@ jobs:
   hadolint:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Run Hadolint
       uses: hadolint/hadolint-action@v3
       with:
@@ -100,7 +100,7 @@ jobs:
     permissions:
       security-events: write
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: github/codeql-action/init@v3
       with:
         languages: go
@@ -110,7 +110,7 @@ jobs:
   coverage:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Go
       uses: actions/setup-go@v5
       with:
@@ -128,7 +128,7 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Log in to Docker Hub
       uses: docker/login-action@v3
       with:
