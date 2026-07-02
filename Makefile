@@ -25,3 +25,6 @@ docker-run:
 
 lint:
 	golangci-lint run ./...
+
+git-hooks:
+	git config core.hooksPath .githooks

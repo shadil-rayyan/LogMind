@@ -1,0 +1,8 @@
+name: "CodeQL config"
+paths:
+  - cmd/
+  - internal/
+  - pkg/
+paths-ignore:
+  - tests/
+  - Doc/

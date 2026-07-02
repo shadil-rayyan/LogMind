@@ -7,6 +7,8 @@
   <a href="https://goreportcard.com/report/github.com/shadil-rayyan/LogMind"><img src="https://goreportcard.com/badge/github.com/shadil-rayyan/LogMind" alt="Go Report Card"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License"></a>
   <a href="https://github.com/shadil-rayyan/LogMind/releases"><img src="https://img.shields.io/github/v/release/shadil-rayyan/LogMind" alt="Release"></a>
+  <a href="https://codecov.io/gh/shadil-rayyan/LogMind"><img src="https://codecov.io/gh/shadil-rayyan/LogMind/branch/main/graph/badge.svg" alt="Coverage"></a>
+  <a href="https://securityscorecards.dev/viewer/?uri=github.com/shadil-rayyan/LogMind"><img src="https://api.securityscorecards.dev/projects/github.com/shadil-rayyan/LogMind/badge" alt="OpenSSF Scorecard"></a>
 </p>
 
 <h1 align="center">LogMind</h1>
