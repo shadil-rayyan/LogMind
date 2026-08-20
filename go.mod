@@ -3,7 +3,7 @@ module logmind
 go 1.23.0
 
 require (
-	github.com/mattn/go-sqlite3 v1.14.46
+	github.com/mattn/go-sqlite3 v1.14.50
 	github.com/prometheus/client_golang v1.23.2
 )
 
